@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-gateway-platform"
+version = "1.0.0"
+description = "Dependency-free API gateway platform: routing, auth, rate limiting, load balancing, caching, circuit breaking, metrics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar" }]
+dependencies = []
+
+[project.scripts]
+api-gateway = "api_gateway.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
