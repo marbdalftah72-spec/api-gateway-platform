@@ -32,7 +32,7 @@ and extend without installing anything.
 ## Quick start
 
 ```bash
-cd project74-api-gateway-platform
+cd api-gateway-platform
 PYTHONPATH=src python3 -m api_gateway demo
 PYTHONPATH=src python3 -m api_gateway routes --config examples/gateway.json
 PYTHONPATH=src python3 -m api_gateway validate --config examples/gateway.json
@@ -104,4 +104,4 @@ Ammar, AI Engineer.
 
 ![API Gateway Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=api-gateway-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
